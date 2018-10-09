@@ -1,0 +1,3 @@
+Welcome to the YEAR-12-COMPUTER-SCIENCE-RUTLISH wiki!
+
+I will update resources here... 
